@@ -2,7 +2,7 @@
 Nikon Picture Control Files (.NCP)
 
 Film-inspired Picture Controls for Nikon Cameras
-Give your Z 7II a film-inspired colour or black-and-white rendering when you shoot. Each .NCP file contains one Nikon Custom Picture Control. Browse the collection by manufacturer and film stock, then copy your favourites to a memory card. You can keep nine ready to shoot in the camera.
+Give your Nikon camera a film-inspired colour or black-and-white rendering when you shoot. Each .NCP file contains one Nikon Custom Picture Control. Browse the collection by manufacturer and film stock, then copy your favourites to a memory card. You can keep nine ready to shoot in the camera.
 
 The profiles combine a Nikon base Picture Control with a custom tone curve, sharpening, and colour or monochrome settings. They are creative interpretations of film stocks. Grain, halation around bright lights, and the surface texture of an instant print are outside the scope of these files. A speed such as “400” in a film name identifies the stock; you still choose the camera ISO for your exposure.
 Choose your films
@@ -15,14 +15,14 @@ Ilford-HP5 Plus.NCP	Black-and-white scenes where you want more open shadows
 
 
 1. Prepare the memory card
-1. Use an SD or CFexpress/XQD card that already works in your Z 7II. Turn the camera off before removing the card, then open the card on your computer.
+1. Use an SD or CFexpress/XQD card that already works in your camera. Turn the camera off before removing the card, then open the card on your computer.
 2. At the top level of the card, alongside the existing DCIM folder, open or create a folder named NIKON. Inside it, open or create CUSTOMPC.
 3. Make a copy of each film file you want to install. Give each copy an unused filename from PICCON01.NCP through PICCON99.NCP. Use two digits and keep the .NCP extension. Keep the descriptive originals on your computer.
 4. Put the numbered files directly inside NIKON/CUSTOMPC/. If the card already contains a numbered file, choose another number to preserve it. Eject the card from the computer.
 For example, to load Portra 400, copy Kodak-Portra 400.NCP, rename the copy to PICCON01.NCP if 01 is free, and place it here:
 NIKON/CUSTOMPC/PICCON01.NCP
 The file number identifies the copy on the card. The film name is stored inside the file, so the camera can display Portra 400. You can assign it to any available camera slot, regardless of the file number.
-2. Import into the Z 7II
+2. Import into the camera.
 1. Insert the card and turn on the camera. If two cards are installed, open Photo shooting menu → Primary slot selection and select the slot containing the profiles.
 2. Press MENU, open the Photo shooting menu (camera icon), and choose Manage Picture Control.
 3. Choose Load/save → Copy to camera.
@@ -43,6 +43,6 @@ The import list is empty. Check that the card contains a path such as NIKON/CUST
 
 The film was copied but the next shot looks the same. Check the active entry under Set Picture Control. Importing a profile and selecting it for shooting are separate steps.
 Nikon documentation
-- Z 7II / Z 6II manual — Manage Picture Control
+- Nikon manual — Manage Picture Control
 - Nikon NX Studio — Importing and exporting Custom Picture Controls
-The collection's file structures and tone curves have been checked in software. Import on a physical Z 7II has yet to be verified.
+The collection's file structures and tone curves have been checked in software. Import on a physical camera has yet to be verified.
