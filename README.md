@@ -44,5 +44,5 @@ The import list is empty. Check that the card contains a path such as NIKON/CUST
 The film was copied but the next shot looks the same. Check the active entry under Set Picture Control. Importing a profile and selecting it for shooting are separate steps.
 Nikon documentation
 - Nikon manual — Manage Picture Control
-- Nikon NX Studio — Importing and exporting Custom Picture Controls
-The collection's file structures and tone curves have been checked in software. Import on a physical camera has yet to be verified.
+- Nikon NX Studio — Importing and exporting Custom Picture Controls (150 NCP files can be loaded at one time)
+The collection's file structures and tone curves have been checked in software. 
