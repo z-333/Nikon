@@ -2,7 +2,7 @@
 
 Version 2 includes 72 film presets from 23 manufacturers for Nikon cameras that support custom `.NCP` Picture Controls. The presets have been rebuilt for closer matches to the original film stocks, with revised tone curves and stock-specific colour or monochrome settings. Start with the descriptively named files in the `Named/` folder. Preview the films in NX Studio, then take your nine favourites into the camera.
 
-## 1. Preview up to 150 films on one NEF test image
+## 1. Preview films on one NEF test image
 
 1. Unzip the collection on your computer. Keep the manufacturer and film-stock names on the files in `Nikon_Film_Profiles_v3/` so you can find your favourites again.
 2. In **NX Studio**, choose **Custom Picture Control → Import Custom Picture Control → Import from file**. Import your choice of 150 presets from `Nikon_Film_Profiles_v3/`. NX Studio can hold **150 custom Picture Controls in total**. Any you already have installed count toward that limit.
