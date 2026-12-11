@@ -1,15 +1,15 @@
 # Nikon Film Picture Controls · Version 2
 
-Version 2 includes 183 film presets from 23 manufacturers for Nikon cameras that support custom `.NCP` Picture Controls. The presets have been rebuilt for closer matches to the original film stocks, with revised tone curves and stock-specific colour or monochrome settings. Start with the descriptively named files in the `Named/` folder. Preview the films in NX Studio, then take your nine favourites into the camera.
+Version 2 includes 72 film presets from 23 manufacturers for Nikon cameras that support custom `.NCP` Picture Controls. The presets have been rebuilt for closer matches to the original film stocks, with revised tone curves and stock-specific colour or monochrome settings. Start with the descriptively named files in the `Named/` folder. Preview the films in NX Studio, then take your nine favourites into the camera.
 
-## 1. Preview up to 150 films on one NEF
+## 1. Preview up to 150 films on one NEF test image
 
 1. Unzip the collection on your computer. Keep the manufacturer and film-stock names on the files in `Nikon_Film_Profiles_v2/` so you can find your favourites again.
 2. In **NX Studio**, choose **Custom Picture Control → Import Custom Picture Control → Import from file**. Import your choice of 150 presets from `Nikon_Film_Profiles_v2/`. NX Studio can hold **150 custom Picture Controls in total**. Any you already have installed count toward that limit.
 3. Open one Nikon RAW (`.NEF`) photo you know well. In **Adjustments → Picture Control**, choose **Camera compatible** if needed, then select an imported film by name. To preview the next film, choose it from the same menu. Keep exposure and white balance fixed so you can see what each preset changes.
 4. Write down the names of your nine favourites. For a quick comparison, look at the same three details each time, such as skin, a deep shadow and a bright highlight. To audition the remaining 33 films later, make room by removing presets you have already reviewed from NX Studio. Keep their original files in `Nikon_Film_Profiles_v2/` for re-import.
 
-   TIP:  You can import 150 presets all at once by selecting multiple files.  
+   TIP:  You can import the presets all at once by selecting multiple files.  
 
 [Nikon NX Studio guide to importing custom Picture Controls](https://www.nikonimglib.com/nxstdo/onlinehelp/en/copy_custom_picture_controls_50.html)
 
